@@ -1,3 +1,23 @@
+# Rotterdam Breast Cancer Study – Prediction and Causal Inference
+
+**Clinical question:** Can we predict 5-year recurrence and 10-year mortality, and what is the effect of adjuvant hormonal therapy once confounding is controlled?
+
+**Data:** Rotterdam cohort, n ≈ 2,982 patients (public dataset).
+
+**Methods**
+- Logistic regression for 5-year recurrence and 10-year mortality
+- Cox proportional hazards models for time-to-event outcomes
+- Causal inference: propensity score, IPTW, matching
+
+**Key result:** [e.g. the crude analysis suggests hormonal therapy is harmful (HR [x]); after IPTW the effect reverses (HR [y])]
+
+**Files:** `code_rengifo_final.ipynb` (full pipeline) · `Report_SMHD_Rotterdam_Rengifo.pdf` (6-page report)
+
+**Tools:** Python (lifelines, scikit-learn, statsmodels)
+
+
+
+
 Statistical Models for Healthcare Data
 
 Prognosis and Treatment Effects in Breast Cancer: A Multi-Model Analysis of the Rotterdam Cohort.
